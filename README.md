@@ -1,10 +1,10 @@
-# 3-Stage Ring Oscillator — VLSI Design (Microwind)
+# 3-Stage Ring Oscillator — VLSI Design (Cadence)
 
-Design, layout, and simulation of a 3-stage CMOS ring oscillator using **Microwind** on a 90nm/120nm technology node. This project was completed as a special assignment for the VLSI Design course (2EC601CC24) at Nirma University.
+Design, layout, and simulation of a 3-stage CMOS ring oscillator using **Cadence** on a 90nm/120nm technology node. This project was completed as a special assignment for the VLSI Design course (2EC601CC24) at Nirma University.
 
 ## Authors
 - Hari Vyas (23BEC063)
-- Happy Patel (23BEC062)
+
 
 **Guided by:** Prof. Purvi Patel, Prof. Vijay Savani
 Department of Electronics and Communication Engineering, Institute of Technology, Nirma University
@@ -42,9 +42,8 @@ A ring oscillator is built from an odd number of inverters connected in a closed
 ├── report/
 │   └── VLSI_Ring_Oscillator_Report.pdf   # Full assignment report
 ├── layout/
-│   └── ring_oscillator.msk               # Microwind layout file
-├── schematic/
-│   └── ring_oscillator_schematic.sch     # (if exported separately)
+│   └── ring_oscillator.msk               
+│   └── ring_oscillator_schematic.sch     
 ├── images/
 │   ├── gate_level_diagram.png
 │   ├── transistor_schematic.png
