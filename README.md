@@ -1,6 +1,6 @@
 # 3-Stage Ring Oscillator — VLSI Design (Cadence)
 
-Design, layout, and simulation of a 3-stage CMOS ring oscillator using **Cadence** on a 90nm/120nm technology node. This project was completed as a special assignment for the VLSI Design course (2EC601CC24) at Nirma University.
+Design, layout, and simulation of a 3-stage CMOS ring oscillator using **Cadence** on a 180nm/120nm technology node. This project was completed as a special assignment for the VLSI Design course (2EC601CC24) at Nirma University.
 
 ## Authors
 - Hari Vyas (23BEC063)
